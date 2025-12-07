@@ -1,0 +1,283 @@
+.webHeader {
+  padding: 2px;
+  text-align: center;
+  background-color: #290025;
+  margin-bottom: 0px;
+}
+
+.modal-backdrop {
+  background-color: transparent;
+
+}
+
+
+.modal-content {
+  border-width: 10px; /* Adjust the value as needed */
+  border-color: #290025;
+  /* box-shadow: 12px 12px 7px 3px #555555; */
+}
+
+.signIn_button {
+  margin-top: -40px;
+  margin-right: 30px;
+  float: right;
+  position:relative;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s;
+  font-style: bold;
+  font-size: 16px;
+  background-color: #c76464;
+  color: aliceblue;
+}
+.signIn_button:hover {
+  letter-spacing: 1px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+.signUp_button {
+  margin-top: -16px;
+  margin-right: 20px;
+  float: right;
+  position:relative;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s;
+  font-style: bold;
+  font-size: 16px;
+  background-color: #c76464;
+  color: aliceblue;
+}
+.signUp_button:hover {
+  letter-spacing: 1px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+.signOut_button {
+  margin-top: -45px;
+  margin-right: 20px;
+  float: right;
+  position:relative;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s;
+  font-style: bold;
+  font-size: 16px;
+  background-color: #c76464;
+  color: aliceblue;
+}
+
+.signOut_button:hover {
+  letter-spacing: 1px;
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.profile_button{
+  margin-top: -45px;
+  margin-right: 155px;
+  float: right;
+  position:relative;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s;
+  font-style: bold;
+  font-size: 16px;
+  background-color: #c76464;
+  color: aliceblue;
+}
+
+.profile_button:hover {
+  letter-spacing: 1px;
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.brandName {
+  padding-bottom: 50px;
+  color: #c76464;
+}
+.mainLogo {
+  padding: 5px;
+  width: 150px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+#brandName {
+  text-decoration: overline underline;
+  font-family: Arial, Helvetica, sans-serif;
+  color:white;
+  display: inline-block
+}
+
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #290025;
+  color: aliceblue;
+}
+.footerContent{
+  display:grid;
+  grid-column-gap: 1rem;
+  grid-row-gap: 0.1px;
+  grid-template-columns: auto auto auto;
+  grid-templace-rows:auto auto auto;
+}
+
+.footerContent h3{
+  text-decoration: underline overline;
+}
+.nav-link{
+  font-weight: 900;
+  color: aliceblue;
+}
+.nav-link:hover{
+  font-weight: 900;
+  color: rgb(232, 225, 21);
+}
+.navbar {
+  background-color: #c76464;
+  font-weight: bold;
+  display: block;
+  position:relative;
+}
+.navbar li {
+  list-style-type: none;
+}
+.navbar li a {
+  color:white;
+}
+
+.form-group{
+  margin-bottom: 5%;
+}
+
+.form-control::placeholder{
+ color: #888282;
+}
+
+.errorMessageWrap{
+
+  margin-left: 5%;
+  margin-bottom: 5%;
+  color: red;
+}
+
+.profile_box {
+  box-shadow: 12px 12px 7px 3px #555555;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: left;
+  border: 1px solid #11001C;
+  padding-bottom: 30px;
+  width: 400px;
+}
+
+.profile_title{
+  text-decoration: none;
+  font-weight: 900;
+  font-style: bold;
+  font-size: 24px;
+  background-color: #290025;
+  color: white;
+  padding-left: 10px;
+  padding-top: 10px;
+  padding-bottom: auto;
+  margin-bottom: 10px;
+}
+
+.profilePic {
+  width: 70px;
+  float: left;
+  margin-left: 10px;
+  margin-right: auto;
+  margin-top: auto;
+  border-radius: 8px;
+}
+
+.edit_button {
+  margin-right: 15px;
+  border: none;
+  float: right;
+  background-color: None;
+  border-radius: 100px;
+  padding: 0px;
+}
+
+.remove_button {
+  margin-right: 10px;
+  border: none;
+  float: right;
+  background-color: red;
+  border-radius: 100px;
+  padding: 0px;
+}
+
+.profileEditIcon {
+  width: 20px;
+  float: right;
+  /* margin-right: 10px; */
+}
+
+.profileRemoval {
+  width: 20px;
+  float: right;
+  /* margin-right: 10px; */
+}
+
+.profile_body_username {
+  text-align: left;
+  margin-left: 13px;
+  font-weight: 700;
+}
+
+.profile_body_email {
+  text-align: left;
+  margin-left: 13px;
+  margin-right: auto;
+  margin-top: 5px;
+}
+
+.profile_footer {
+  text-align: left;
+  margin-left: 30px;
+  margin-right: 30px;
+  margin-right:0%;
+}
+
+.ediProfileForm {
+ margin: 300px;
+}
+
+
+
+
+/*
+Thinking of having a colour palette like this
+3A015C - Russion Violet
+4F0147 - Palatinate
+35012C - Dark Purple
+290025 - Even Darker Purple
+11001C - Darkest Purple
+
+<a href="https://www.flaticon.com/free-icons/cinema" title="cinema icons">Cinema icons created by IYAHICON - Flaticon</a>
+*/
